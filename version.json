@@ -1,1 +1,8 @@
-{"versionCode":7,"versionName":"1.6","url":"https://cdn.jsdelivr.net/gh/qeadzcp/course-player@v1.6/course-player-v1.6.apk","fallbackUrl":"https://github.com/qeadzcp/course-player/releases/download/v1.6/course-player-v1.6.apk","notes":"修复播放时状态栏和底部手势条还显示的问题，现在点开视频是真正的全屏；另含上一版的在线检查更新功能。","force":false}
+{
+  "versionCode": 7,
+  "versionName": "1.6",
+  "url": "https://github.com/qeadzcp/course-player/releases/download/v1.6/course-player-v1.6.apk",
+  "fallbackUrl": "https://cdn.jsdelivr.net/gh/qeadzcp/course-player@v1.6/course-player-v1.6.apk",
+  "notes": "修复播放时状态栏和底部手势条还显示的问题，现在点开视频是真正的全屏；另含上一版的在线检查更新功能。",
+  "force": false
+}
