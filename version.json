@@ -1,1 +1,9 @@
-{"versionCode": 40, "versionName": "1.39", "apk": "course-player-v1.39.apk", "url": "https://github.com/qeadzcp/course-player/releases/download/v1.39/course-player-v1.39.apk", "fallbackUrl": "https://cdn.jsdelivr.net/gh/qeadzcp/course-player@main/apk/course-player-v1.39.apk", "notes": "1. 修复偶发问题：看完一节课退出后，再点任何一节都黑屏、打不开（只剩一个播放键），必须退出 App 重进才恢复。现在每次起播前都会把播放器彻底复位，退出和起播互不干扰，这个毛病不会再出现。\n2. 播放更稳：万一起播卡住，系统会自动复位重播，不会一直黑屏干等；实在播不了会给出提示，不会没反应。\n3. 已下载的课程播放更稳：本地课起播、恢复都直接走本地文件，不再绕在线地址。\n4. 预热不再偷跑流量：进课程页只提前准备播放地址，不再提前拉视频数据；已经下载好的课连地址都不用准备。\n直接覆盖升级就行，账号和已经下载的课都不受影响。", "force": false}
+{
+  "versionCode": 41,
+  "versionName": "1.40",
+  "apk": "course-player-v1.40.apk",
+  "url": "https://github.com/qeadzcp/course-player/releases/download/v1.40/course-player-v1.40.apk",
+  "fallbackUrl": "https://cdn.jsdelivr.net/gh/qeadzcp/course-player@main/apk/course-player-v1.40.apk",
+  "notes": "1. 调完倍速不用再等：播放时调好倍速（或切上下节）后，控制条过几秒自动消失，这时遥控焦点会自己回到画面上，直接按左右键就能快进快退。\n2. 练习页往下按不再跑偏：在「练习」里按方向键往下走，焦点只会在课程和习题之间顺序移动，不会再突然跳到左边的菜单栏里；想去左边菜单按左键就行。\n3. 答题时顺序更顺手：做题页面从「返回」往下按，先到选项（A/B/C/D），选完一项焦点就停在那一项上；选项走完再往下才是「提交答案」和答题卡。\n直接覆盖升级就行，账号和已经下载的课都不受影响。",
+  "force": false
+}
