@@ -1,9 +1,9 @@
 {
-  "versionCode": 41,
-  "versionName": "1.40",
-  "apk": "course-player-v1.40.apk",
-  "url": "https://github.com/qeadzcp/course-player/releases/download/v1.40/course-player-v1.40.apk",
-  "fallbackUrl": "https://cdn.jsdelivr.net/gh/qeadzcp/course-player@main/apk/course-player-v1.40.apk",
-  "notes": "1. 调完倍速不用再等：播放时调好倍速（或切上下节）后，控制条过几秒自动消失，这时遥控焦点会自己回到画面上，直接按左右键就能快进快退。\n2. 练习页往下按不再跑偏：在「练习」里按方向键往下走，焦点只会在课程和习题之间顺序移动，不会再突然跳到左边的菜单栏里；想去左边菜单按左键就行。\n3. 答题时顺序更顺手：做题页面从「返回」往下按，先到选项（A/B/C/D），选完一项焦点就停在那一项上；选项走完再往下才是「提交答案」和答题卡。\n直接覆盖升级就行，账号和已经下载的课都不受影响。",
+  "versionCode": 42,
+  "versionName": "1.41",
+  "apk": "course-player-v1.41.apk",
+  "url": "https://github.com/qeadzcp/course-player/releases/download/v1.41/course-player-v1.41.apk",
+  "fallbackUrl": "https://cdn.jsdelivr.net/gh/qeadzcp/course-player@main/apk/course-player-v1.41.apk",
+  "notes": "1. 底部不再有版本号那一行：以前屏幕最下面固定显示的版本号已经去掉（做题时它会挡住下面的按钮），版本号改到「我的」页面最下方看，其他页面都不再出现。\n2. 电视上点还没下载的课，会先弹提示了：光标点到一节还没下载的课按确定，会先跳出「请下载观看」，光标直接停在「下载」上，按确定才开始下载；点「取消」就回到课程列表。已经下载好的课还是点开直接播。\n3. 电视播放时按菜单键能呼出菜单了：播放中按遥控器的菜单键，就能唤出控制条（上一节/下一节/倍速都在里面），再按一次收起。\n直接覆盖升级就行，账号和已经下载的课都不受影响。",
   "force": false
 }
