@@ -1,10 +1,1 @@
-{
-  "versionCode": 43,
-  "versionName": "1.42",
-  "apk": "course-player-v1.42.apk",
-  "url": "https://github.com/qeadzcp/course-player/releases/download/v1.42/course-player-v1.42.apk",
-  "fallbackUrl": "https://cdn.jsdelivr.net/gh/qeadzcp/course-player@main/apk/course-player-v1.42.apk",
-  "sha256": "46bc9151ed552660a70563d6bc66a3aebd3fcfeab3f5474b94d1ec3a9a7d1545",
-  "notes": "1. 后台更好用了：找学员可以按「多久没登录」筛选、能批量停用，小节还能一键按编号排好顺序；2. 更新更安全：下载完先核对安装包，没问题才安装；3. 登录页更清爽，改服务器的入口收进后台了。",
-  "force": false
-}
+{"apk":"course-player-v1.43.apk","fallbackUrl":"https://cdn.jsdelivr.net/gh/qeadzcp/course-player@main/apk/course-player-v1.43.apk","force":false,"notes":"打开更快了：地址簿改走自家服务器，App 启动和检查更新不用再等国外慢通道。其他功能和界面没有变化。","sha256":"c361f5ad85d0f4af8c0c69010e511b45728aecb81515b46825bac23c00f8ace7","url":"https://github.com/qeadzcp/course-player/releases/download/v1.43/course-player-v1.43.apk","versionCode":44,"versionName":"1.43"}
