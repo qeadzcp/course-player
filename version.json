@@ -1,9 +1,10 @@
 {
-  "versionCode": 42,
-  "versionName": "1.41",
-  "apk": "course-player-v1.41.apk",
-  "url": "https://github.com/qeadzcp/course-player/releases/download/v1.41/course-player-v1.41.apk",
-  "fallbackUrl": "https://cdn.jsdelivr.net/gh/qeadzcp/course-player@main/apk/course-player-v1.41.apk",
-  "notes": "1. 底部不再有版本号那一行：以前屏幕最下面固定显示的版本号已经去掉（做题时它会挡住下面的按钮），版本号改到「我的」页面最下方看，其他页面都不再出现。\n2. 电视上点还没下载的课，会先弹提示了：光标点到一节还没下载的课按确定，会先跳出「请下载观看」，光标直接停在「下载」上，按确定才开始下载；点「取消」就回到课程列表。已经下载好的课还是点开直接播。\n3. 电视播放时按菜单键能呼出菜单了：播放中按遥控器的菜单键，就能唤出控制条（上一节/下一节/倍速都在里面），再按一次收起。\n直接覆盖升级就行，账号和已经下载的课都不受影响。",
+  "versionCode": 43,
+  "versionName": "1.42",
+  "apk": "course-player-v1.42.apk",
+  "url": "https://github.com/qeadzcp/course-player/releases/download/v1.42/course-player-v1.42.apk",
+  "fallbackUrl": "https://cdn.jsdelivr.net/gh/qeadzcp/course-player@main/apk/course-player-v1.42.apk",
+  "sha256": "46bc9151ed552660a70563d6bc66a3aebd3fcfeab3f5474b94d1ec3a9a7d1545",
+  "notes": "1. 后台更好用了：找学员可以按「多久没登录」筛选、能批量停用，小节还能一键按编号排好顺序；2. 更新更安全：下载完先核对安装包，没问题才安装；3. 登录页更清爽，改服务器的入口收进后台了。",
   "force": false
 }
